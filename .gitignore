@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.idea/
+.vscode/
+.venv/
+env/
+venv/
+results/
+*.log
+DTFH_T53_report (1).pdf
